@@ -1,10 +1,4 @@
 source 'https://rubygems.org'
 
-gem 'therubyracer', '0.12.3'
-gem 'jekyll', '3.8.5'
-gem 'jekyll-less', '0.0.4'
-gem 'redcarpet', '3.4.0'
-gem 'html-proofer', '3.10.1'
-gem 'image_optim', '0.26.3'
-gem 'image_optim_pack', '0.5.1.20190105'
-gem 'rake', '12.3.2'
+gem 'github-pages', '~> 232', group: :jekyll_plugins
+gem 'webrick', '~> 1.8'

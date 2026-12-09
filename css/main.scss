@@ -1,38 +1,41 @@
+---
+---
+
 // Flat UI Colors.
-@turquoise: #1abc9c;
-@green-sea: #16a085;
-@emerald: #2ecc71;
-@nephritis: #27ae60;
-@peter-river: #3498db;
-@belize-hole: #2980b9;
-@belize-hole-very-dark: #174869;
-@belize-hole-dark: #206592;
-@belize-hole-slightly-light: #2e90d1;
-@belize-hole-light: #6db1df;
-@belize-hole-very-light: #abd3ed;
-@belize-hole-extreme-light: #d5e9f6;
-@amethyst: #9b59b6;
-@wisteria: #8e44ad;
-@wet-asphalt: #34495e;
-@midnight-blue: #2c3e50;
-@sun-flower: #f1c40f;
-@orange: #f39c12;
-@carrot: #e67e22;
-@pumpkin: #d35400;
-@alizarin: #e74c3c;
-@pomegranate: #c0392b;
-@clouds: #ecf0f1;
-@silver: #bdc3c7;
-@concrete: #95a5a6;
-@asbestos: #7f8c8d;
-@gray: @concrete;
-@gray-light: @silver;
-@inverse: white;
+$turquoise: #1abc9c;
+$green-sea: #16a085;
+$emerald: #2ecc71;
+$nephritis: #27ae60;
+$peter-river: #3498db;
+$belize-hole: #2980b9;
+$belize-hole-very-dark: #174869;
+$belize-hole-dark: #206592;
+$belize-hole-slightly-light: #2e90d1;
+$belize-hole-light: #6db1df;
+$belize-hole-very-light: #abd3ed;
+$belize-hole-extreme-light: #d5e9f6;
+$amethyst: #9b59b6;
+$wisteria: #8e44ad;
+$wet-asphalt: #34495e;
+$midnight-blue: #2c3e50;
+$sun-flower: #f1c40f;
+$orange: #f39c12;
+$carrot: #e67e22;
+$pumpkin: #d35400;
+$alizarin: #e74c3c;
+$pomegranate: #c0392b;
+$clouds: #ecf0f1;
+$silver: #bdc3c7;
+$concrete: #95a5a6;
+$asbestos: #7f8c8d;
+$gray: $concrete;
+$gray-light: $silver;
+$inverse: white;
 
 // Our branding.
-@primary-brand: #FF6600;
+$primary-brand: #FF6600;
 
-@header-footer-color: @midnight-blue;
+$header-footer-color: $midnight-blue;
 
 /* Disable bootstrap responsiveness. */
 .container {
@@ -48,14 +51,14 @@
     background: #F9F9F9;
 
     h1 {
-      color: @primary-brand;
+      color: $primary-brand;
     }
   }
 }
 
 p, a, li {
   font-family:'Open Sans', sans-serif;
-  color: @wet-asphalt;
+  color: $wet-asphalt;
 }
 
 .intro-title {
@@ -64,7 +67,7 @@ p, a, li {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Lato', sans-serif;
-  color: @primary-brand;
+  color: $primary-brand;
   font-weight: 700;
   margin-bottom: 0.5em;
   margin-top: 2em;
@@ -91,7 +94,7 @@ body {
   }
 
   h3 {
-    color: @primary-brand;
+    color: $primary-brand;
   }
 }
 
@@ -99,7 +102,7 @@ body {
   vertical-align: top;
 
   a p {
-    color: @belize-hole;
+    color: $belize-hole;
   }
 }
 
@@ -134,12 +137,12 @@ footer {
   bottom: 0;
   left: 0;
   right: 0;
-  background: @header-footer-color;
-  color: @clouds;
+  background: $header-footer-color;
+  color: $clouds;
   box-shadow: 0 -1px 2px rgba(50, 50, 50, 0.1);
 
   a {
-    color: @concrete;
+    color: $concrete;
 
     &:hover {
       color: white;
@@ -157,7 +160,7 @@ footer {
 }
 
 a, .btn-link, .accent {
-  color: @belize-hole;
+  color: $belize-hole;
 }
 
 .btn {
@@ -165,15 +168,15 @@ a, .btn-link, .accent {
 }
 
 .navbar {
-  background: @header-footer-color;
+  background: $header-footer-color;
 
   a {
-    color: @clouds;
+    color: $clouds;
 
     &:hover,
     &:focus {
-      color: @clouds;
-      background: @peter-river;
+      color: $clouds;
+      background: $peter-river;
       text-decoration: none;
     }
   }
@@ -183,7 +186,7 @@ a, .btn-link, .accent {
   background: white;
 
   &:hover {
-    background: @clouds;
+    background: $clouds;
   }
 }
 
@@ -219,7 +222,7 @@ a, .btn-link, .accent {
 }
 
 .current, .current:hover, .current:focus {
-  background: @belize-hole !important;
+  background: $belize-hole !important;
 }
 
 .right-navbar > ul {
@@ -234,7 +237,7 @@ a, .btn-link, .accent {
 
 .right-navbar a {
   border-radius: 0;
-  color: @belize-hole;
+  color: $belize-hole;
 }
 
 .nav-pills > li > a,
@@ -249,8 +252,8 @@ a, .btn-link, .accent {
   padding-left: 15px;
   font-size: 13pt;
   font-weight: 900;
-  color: @clouds;
-  background: @belize-hole-very-dark;
+  color: $clouds;
+  background: $belize-hole-very-dark;
 }
 
 .nav-pills .nav-1 > li > a {
@@ -259,19 +262,19 @@ a, .btn-link, .accent {
   padding-bottom: 10px;
   padding-left: 20px;
   font-size: 12pt;
-  color: @clouds;
-  background: @belize-hole-dark;
+  color: $clouds;
+  background: $belize-hole-dark;
 }
 
 .nav-pills .nav-1 > li > a:hover,
 .nav-pills .nav-1 > li > a:focus {
-  background: @peter-river;
+  background: $peter-river;
 }
 
 .nav-pills .nav-1 > li.active > a,
 .nav-pills .nav-1 > li.active > a:hover,
 .nav-pills .nav-1 > li.active > a:focus {
-  background: @belize-hole-slightly-light;
+  background: $belize-hole-slightly-light;
 }
 
 .nav-pills .nav-2 > li > a {
@@ -298,20 +301,20 @@ a, .btn-link, .accent {
 .nav-pills .nav-2 > li.active > a,
 .nav-pills .nav-2 > li.active > a:hover,
 .nav-pills .nav-2 > li.active > a:focus {
-  background: @belize-hole-light;
-  color: @clouds;
+  background: $belize-hole-light;
+  color: $clouds;
 }
 
 .nav-pills .nav-3 > li.active > a,
 .nav-pills .nav-3 > li.active > a:hover,
 .nav-pills .nav-3 > li.active > a:focus {
-  background: @belize-hole-very-light;
+  background: $belize-hole-very-light;
 }
 
 .nav-pills .nav-4 > li.active > a,
 .nav-pills .nav-4 > li.active > a:hover,
 .nav-pills .nav-4 > li.active > a:focus {
-  background: @belize-hole-extreme-light;
+  background: $belize-hole-extreme-light;
 }
 
 .docs-nav {
@@ -325,7 +328,7 @@ a, .btn-link, .accent {
 
 .docs-nav a {
   font-size: 13pt;
-  color: @wet-asphalt;
+  color: $wet-asphalt;
   background: #eee;
   padding: 5px 12px 7px;
   border-radius: 5px;
@@ -333,7 +336,7 @@ a, .btn-link, .accent {
 
 .docs-nav a:before,
 .docs-nav a:after {
-  color: @gray;
+  color: $gray;
   font-size: 20pt;
   font-weight: 900;
   vertical-align: -1px;
@@ -345,7 +348,7 @@ a, .btn-link, .accent {
   text-decoration: none;
 
   &:before, &:after {
-    color: @primary-brand;
+    color: $primary-brand;
   }
 }
 
@@ -429,19 +432,6 @@ a, .btn-link, .accent {
   font-family: Georgia, serif;
   color:#A4A4A4;
 } 
-
-#user-count-row {
-  width:760px; 
-  height:20px;
-  font-size: 20px;
-  font-weight: bold;
-  color: #4379D1;
-}
-
-#user-count-numbers-row {
-  font-size: 22pt;
-  color:#F0590F;
-}
 
 #github-logo {
   width:19px;

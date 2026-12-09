@@ -50,46 +50,7 @@ var pptlabs = pptlabs||{};
     };
 })(pptlabs);
 
-(function(usersCount) {
-    usersCount.usersCounter = function(currentDate, baseDate, newUsersPerHour, baseUser) {
-        var errorMsg = "Thousands of";
-        if (!currentDate || !baseDate) {
-            return errorMsg;
-        }
-        var currBaseDateDifference = new Date(currentDate - baseDate);
-        if (currBaseDateDifference < 0) {
-            return errorMsg;
-        }
-
-        var date = currBaseDateDifference.getDate();
-        var month = currBaseDateDifference.getMonth();
-        var year = currBaseDateDifference.getFullYear() - 1970;
-        var numOfMonths = month + year * 12;
-        var numOfDays = date + numOfMonths * 30;
-        var numOfHours = numOfDays * 24;
-        var numberOfUsers = numOfHours * newUsersPerHour;
-        numberOfUsers += baseUser;
-        return usersCount.formatNumber(numberOfUsers);
-    };
-
-    usersCount.formatNumber = function(number) {
-        number += '';
-        var expression = /(\d+)(\d{3})/;
-        while (expression.test(number)) {
-            number = number.replace(expression, '$1' + ',' + '$2');
-        }
-        return number;
-    };
-})(pptlabs);
-
 $(function() {
     pptlabs.showTestimonials();
-    // Parameters for the estimation calculation
-    var baseDate = new Date('November 30, 2015 00:00:00');  //The date the parameters were adjusted
-    var baseUsers = 150000;     //The submission count on the above date
-    var newUsersPerHour = 21; //The rate at which the new users is growing
-    //set the submission count in the page
-    var e = document.getElementById("user-count-numbers-row");
-    var currentDate = new Date();
-    e.innerHTML = pptlabs.usersCounter(currentDate, baseDate, newUsersPerHour, baseUsers);
+
 });

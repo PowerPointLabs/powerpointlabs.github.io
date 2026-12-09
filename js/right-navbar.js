@@ -1,5 +1,5 @@
 function styleRightNavbar() {
-  var container = document.getElementsByClassName("container")[0];
+  var container = document.getElementsByClassName("docs-container")[0];
   var containerHeight = container.clientHeight;
   var containerBottom = container.offsetTop + containerHeight;
   var nav = document.getElementsByTagName("nav")[0];
@@ -100,7 +100,9 @@ window.onload = function() {
   
   styleRightNavbar();
 
-  navbarList.scrollTop = currentPageItem.offsetTop;
+  if (currentPageItem && currentPageItem.offsetTop != null) {
+    navbarList.scrollTop = currentPageItem.offsetTop;
+  }
 }
 
 $(window).scroll(function () {
